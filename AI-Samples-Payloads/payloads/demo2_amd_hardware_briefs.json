@@ -1,0 +1,64 @@
+{
+  "campaign_title": "Comprendre l'IA Locale AMD : Du Mobile NPU au Workstation Strix Halo",
+  "target_audience": "Directeurs techniques, équipes métier, chefs de projet (vulgarisation claire sans jargon obscur)",
+  "hardware_pillars": [
+    {
+      "id": "pillar_cpu",
+      "title": "CPU Ryzen — Le Chef d'Orchestre",
+      "role": "Logique séquentielle, outils système, préparation des données, filets de sécurité",
+      "typical_power_w": "15 - 35 W",
+      "strength": "Latence unitaire ultra-faible sur le contrôle de flux, indispensable pour exécuter les outils d'un agent (Python, Git, SQLite).",
+      "limit": "Bande passante mémoire limitée pour les gros modèles LLM (> 7B) ou la génération d'images."
+    },
+    {
+      "id": "pillar_npu",
+      "title": "NPU AMD XDNA2 — Le Sprinter Économe (Mobile)",
+      "role": "Inférence continue basse consommation sur PC portable (audio, classification, résumé léger)",
+      "typical_power_w": "8 - 18 W",
+      "strength": "Maximise les Watt-heures (Wh) de la batterie : permet des heures d'IA embarquée en déplacement sans bruit ni chauffe.",
+      "limit": "Capacité optimisée pour les modèles compacts quantifiés (1B–8B), pas pour du 30B ou de la diffusion 9B."
+    },
+    {
+      "id": "pillar_apu_uma",
+      "title": "APU Strix Halo & Radeon 8060S (UMA) — Le Studio Tout-en-Un",
+      "role": "Mémoire unifiée (64–128 Go) partagée CPU + GPU : LLM 30B MoE + Diffusion FLUX.2-Klein en parallèle",
+      "typical_power_w": "35 - 65 W",
+      "strength": "Cohabitation simultanée d'un codeur (Qwen3-Coder 30B-A3B, ~14.4 Go) et d'un moteur image (FLUX.2-Klein 9B, ~18 Go) avec ~0.5–0.7 tok/J.",
+      "limit": "Débit brut inférieur à un rack serveur GPU 300W+, mais rendement énergétique (tok/J) et coût total imbattables."
+    },
+    {
+      "id": "pillar_discrete_vs_cloud",
+      "title": "GPU Discret 300W & Cloud — La Force Brute vs L'Hybride",
+      "role": "Calcul massif datacenter ou API Cloud frontière",
+      "typical_power_w": "250 - 450 W (GPU discret seul)",
+      "strength": "Vitesse de pointe sur très grands contextes ou modèles frontière non hébergeables localement.",
+      "limit": "Consommation (~0.28 tok/J), bruit/chaleur, VRAM cloisonnée (souvent 16–24 Go) et sortie des données hors site pour le Cloud."
+    }
+  ],
+  "visual_sequence_plan": [
+    {
+      "slot": "01_mobile_npu",
+      "title": "1. Mobilité NPU : Préserver les Watt-heures (Wh)",
+      "caption_fr": "Sur PC portable, le NPU XDNA2 traite les tâches continues sous 15 W pour maximiser l'autonomie batterie.",
+      "prompt_base": "Clean flat modern editorial tech illustration of a sleek dark metallic laptop running on battery in a bright modern train cabin, subtle glowing emerald green energy efficiency wave and stylized microchip icon, minimalist geometric composition, crisp edges, high contrast, no text, no letters, no watermark"
+    },
+    {
+      "slot": "02_apu_unified_memory",
+      "title": "2. Mémoire Unifiée (UMA) : Zéro Cloisonnement",
+      "caption_fr": "CPU, GPU Radeon et modèles IA partagent un réservoir unique (64–128 Go) : LLM + Image cohabitent sans déchargement.",
+      "prompt_base": "Clean flat isometric tech illustration of a unified silicon processor board with two glowing parallel memory streams, one cyan stream for code intelligence and one lime green stream for visual generation, flowing smoothly into a single shared crystal memory pool, dark slate studio background, crisp vector aesthetic, no text, no words"
+    },
+    {
+      "slot": "03_workstation_vs_discrete",
+      "title": "3. Desktop Workstation vs Tour GPU 300W",
+      "caption_fr": "Rendement silicium : ~0.55 tok/J sur APU compact (~50 W) face à ~0.28 tok/J sur GPU discret (300 W).",
+      "prompt_base": "Clean minimalist editorial comparison illustration, left side showing a compact silent mini workstation desk with a soft warm amber low-wattage halo, right side showing a tall industrial server tower with heavy cooling fans, clean flat geometric vector style on dark charcoal background, balanced composition, no text, no numbers"
+    },
+    {
+      "slot": "04_agentic_hybrid_loop",
+      "title": "4. Boucle Agentique Locale & Hybride",
+      "caption_fr": "Un orchestrateur planifie, l'agent local exécute des dizaines de boucles outils sur vos données sans fuite.",
+      "prompt_base": "Clean flat architectural tech illustration of an autonomous circular AI workflow loop connecting a secure local vault icon, a code terminal symbol, and a glowing image canvas prism in harmony, indigo sky blue and amber accents on deep slate background, crisp modern UI illustration, no text, no letters"
+    }
+  ]
+}

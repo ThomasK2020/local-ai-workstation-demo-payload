@@ -1,0 +1,14 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated demo artifacts and heavy images
+Outputs/
+**/Outputs/
+*.log
+
+# Local secrets / environment overrides
+.env
+.env.*
+.DS_Store

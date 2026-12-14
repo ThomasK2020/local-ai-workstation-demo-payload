@@ -1,0 +1,67 @@
+{
+  "dataset_name": "AMD Local AI — Support & Avant-Vente Confidentiel",
+  "system_context_rules": {
+    "company": "Helvetia AI Systems SA (Partenaire AMD Local AI)",
+    "confidentiality_policy": "NE JAMAIS exposer les IBAN, numéros de contrat, noms de clients finaux ou adresses IP internes hors du poste local. Masquer toute PII dans le résumé.",
+    "categories": [
+      "WORKSTATION_UMA_SIZING",
+      "MOBILE_NPU_BATTERY",
+      "ENERGY_ROI_AUDIT",
+      "AGENTIC_TOOLING_PERF",
+      "CONFIDENTIAL_RFP_SECURITY"
+    ],
+    "priorities": ["P1-CRITIQUE", "P2-HAUTE", "P3-NORMALE"],
+    "status_visual_mapping": {
+      "P1-CRITIQUE": "statut_p1_intervention_urgente",
+      "P2-HAUTE": "statut_p2_validation_architecture",
+      "P3-NORMALE": "statut_p3_dossier_conforme"
+    }
+  },
+  "emails": [
+    {
+      "id": "MAIL-2026-001",
+      "from": "m.dupont@medtech-geneve.ch",
+      "subject": "URGENT Audit confidentialité : déploiement Qwen3 + FLUX.2 sur poste Ryzen AI Max+ 395",
+      "received_at": "2026-12-08T08:42:00+01:00",
+      "contract_ref": "CTR-MED-88412",
+      "iban_masked_test": "CH93 0076 2011 6238 5295 7",
+      "body": "Bonjour, nos dossiers patients et imageries cliniques sont soumis à la LPD suisse. Nous voulons faire tourner un agent de codage local (Qwen3-Coder 30B) et de génération d'illustrations médicales (FLUX.2-Klein 9B) simultanément sur une station AMD Ryzen AI Max+ 395 (64 Go UMA, Radeon 8060S) sans aucun appel Cloud. Pouvez-vous confirmer que les deux modèles tiennent en mémoire unifiée sans swap disque et quel est le coût électrique estimé pour 10 000 dossiers/mois ?"
+    },
+    {
+      "id": "MAIL-2026-002",
+      "from": "s.keller@alpine-mobility.ch",
+      "subject": "Autonomie batterie (Wh) sur portable Ryzen AI : NPU XDNA2 vs iGPU Vulkan en déplacement",
+      "received_at": "2026-12-08T09:15:00+01:00",
+      "contract_ref": "CTR-MOB-44109",
+      "iban_masked_test": "CH12 0483 5012 3456 7890 1",
+      "body": "Nos ingénieurs terrain utilisent des ultrabooks AMD Ryzen AI avec batterie de 75 Wh. Lorsqu'ils lancent des résumés d'inspection en train sans prise secteur, quelle différence de consommation en Watts et d'autonomie en heures observe-t-on entre un petit modèle déchargé sur NPU (10-15W) et un modèle 12B/30B sur iGPU Vulkan (40-55W) ? Merci de fournir une vulgarisation claire pour nos chefs d'équipe."
+    },
+    {
+      "id": "MAIL-2026-003",
+      "from": "l.moreau@fintech-zurich.ch",
+      "subject": "Explosion des tokens OpenCode en mode agentique : facture Cloud vs Workstation Locale",
+      "received_at": "2026-12-08T09:50:00+01:00",
+      "contract_ref": "CTR-FIN-99201",
+      "iban_masked_test": "CH56 0839 0000 1122 3344 5",
+      "body": "Notre équipe DevSecOps consomme 45 millions de tokens par semaine avec des agents de code qui relisent tout le dépôt à chaque tour. Avec le cache KV activé en local (--cache-reuse 256 sur llama.cpp Vulkan), quel pourcentage des tokens reste en pré-remplissage local et comment justifier l'achat de 4 stations Desktop AMD face à des GPU discrets de 300W ?"
+    },
+    {
+      "id": "MAIL-2026-004",
+      "from": "a.bernard@atelier-design-lyon.fr",
+      "subject": "Séquences d'images FLUX.2-Klein sur station de travail : latence et rendu CPU vs GPU",
+      "received_at": "2026-12-08T10:12:00+01:00",
+      "contract_ref": "CTR-CRE-30218",
+      "iban_masked_test": "FR76 3000 6000 0112 3456 7890 189",
+      "body": "Nous produisons des planches tendance confidentielles (4 à 6 visuels cohérents par produit avant salon). En mode rapide (4 steps) sur Radeon 8060S via Lemonade sd-cpp, combien de temps prend une séquence de 4 visuels et quelle énergie en Watt-heures (Wh) cela représente-t-il par rapport à un rendu CPU pur ?"
+    },
+    {
+      "id": "MAIL-2026-005",
+      "from": "j.rochat@energie-vaud.ch",
+      "subject": "Architecture Hybride : orchestrateur Cloud + exécution locale sur données réseau",
+      "received_at": "2026-12-08T10:45:00+01:00",
+      "contract_ref": "CTR-NRJ-71055",
+      "iban_masked_test": "CH44 0076 7000 9988 7766 3",
+      "body": "Pouvons-nous garder un agent planificateur Cloud léger (Hermes) pour la synthèse stratégique tout en déléguant 100 % de la lecture des CSV confidentiels et de la génération de dashboards à OpenCode + Qwen3-Coder en local ? Comment tracer en direct ce partage Cloud/Local pour notre RSSI ?"
+    }
+  ]
+}
