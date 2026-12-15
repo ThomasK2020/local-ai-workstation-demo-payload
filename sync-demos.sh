@@ -21,6 +21,7 @@ fi
 if [ -d "${SNOW_SRC}" ]; then
   mkdir -p "${REPO_DIR}/SkiResort-Snow-Agent"
   rsync -a --delete \
+    --exclude '.git' \
     --exclude '__pycache__' \
     --exclude '*.pyc' \
     "${SNOW_SRC}/" "${REPO_DIR}/SkiResort-Snow-Agent/"

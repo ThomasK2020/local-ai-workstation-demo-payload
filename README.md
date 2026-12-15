@@ -12,7 +12,7 @@ Operational local AI demo suites and structured payloads for **AMD Ryzen AI Max+
 
 2. **`SkiResort-Snow-Agent/`** (deployed at `~/data/AI-workspace/SkiResort-Snow-Agent`)
    - Live-coding agentic showcase for `OpenCode` + `lemonade/Qwen3-Coder-30B-A3B-Instruct-GGUF` via proxy `:13306`.
-   - Includes clean reset templates (`.template-snow-watch/`, `.template-snow-watch-v2/`), `SOW_SNOW_RADAR_V2.md`, `reset_snow_demo.sh`, `reset_snow_demo_v2.sh`, and reference `zurich-snow-watch-v2/` implementation.
+   - Includes clean reset templates (`.template-snow-watch/`, `.template-snow-watch-v2/`), `SOW_SNOW_RADAR_V2.md`, `reset_snow_demo.sh`, `reset_snow_demo_v2.sh`, and reference `SkiResort-snow-watch-v2/` implementation.
 
 ## Quick Restore & Sync
 
@@ -38,5 +38,5 @@ python3 run_demo.py --case 3
 
 # Reset or launch OpenCode Live-Coding Snow Radar v2
 ~/data/AI-workspace/SkiResort-Snow-Agent/reset_snow_demo_v2.sh
-cd ~/data/AI-workspace/SkiResort-Snow-Agent/zurich-snow-watch-v2 && opencode
+cd ~/data/AI-workspace/SkiResort-Snow-Agent/SkiResort-snow-watch-v2 && opencode
 ```

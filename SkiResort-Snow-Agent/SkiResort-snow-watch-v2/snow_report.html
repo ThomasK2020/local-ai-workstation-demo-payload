@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zurich &amp; Graubuenden Snow Radar v2</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0f17;color:#e5e7eb;font-family:system-ui,-apple-system,sans-serif;padding:20px;font-variant-numeric:tabular-nums}
+.wrap{max-width:1320px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;background:#111827;border:1px solid #1f2937;border-radius:8px;padding:14px 18px;margin-bottom:18px}
+.top h1{font-size:16px;font-weight:700;letter-spacing:.02em}
+.ts{font-size:12px;color:#9ca3af}
+.stats{display:flex;flex-wrap:wrap;gap:16px;font-size:13px}
+.stat span{color:#9ca3af;margin-right:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(390px,1fr));gap:16px}
+.card{background:#111827;border:1px solid #1f2937;border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.card-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rank{color:#9ca3af;font-weight:700}
+.st-name{font-size:16px;font-weight:700}
+.canton{font-size:11px;color:#9ca3af;border:1px solid #374151;padding:1px 5px;border-radius:4px}
+.score-wrap{display:flex;align-items:center;gap:8px}
+.score{font-size:16px;font-weight:700}
+.badge{font-size:11px;font-weight:700;padding:3px 7px;border-radius:4px;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11px;background:#0b0f17;border:1px solid #1f2937;color:#cbd5e1;padding:3px 7px;border-radius:4px}
+.tag.alert{background:#7f1d1d33;border-color:#ef444466;color:#fca5a5;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.col{background:#0b0f17;border:1px solid #1f2937;border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:5px}
+.col-title{font-size:11px;font-weight:700;color:#9ca3af;margin-bottom:2px}
+.kv{display:flex;justify-content:space-between;font-size:12px}
+.kv span{color:#9ca3af}
+.pills{display:flex;flex-wrap:wrap;gap:6px;font-size:11px}
+.pills span{background:#1f2937;color:#d1d5db;padding:2px 7px;border-radius:4px}
+.fc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.fc-day{background:#0b0f17;border:1px solid #1f2937;border-radius:6px;padding:8px;text-align:center}
+.fc-lbl{font-size:11px;color:#9ca3af}
+.fc-val{font-size:14px;font-weight:700;margin:2px 0;color:#f3f4f6}
+.fc-sub{font-size:11px;color:#9ca3af}
+</style></head><body><div class="wrap">
+<header class="top">
+  <div><h1>ZURICH &amp; GRAUBUENDEN EXPERT SNOW RADAR</h1><div class="ts">Updated: 2026-12-15 01:30 Europe/Zurich</div></div>
+  <div class="stats">
+    <div class="stat"><span>Best:</span><strong>Flumserberg (33/100)</strong></div>
+    <div class="stat"><span>Stations &gt;= 60:</span><strong>0/6</strong></div>
+    <div class="stat"><span>Avg Summit Depth:</span><strong>62 cm</strong></div>
+    <div class="stat"><span>Freezing Level:</span><strong>2000-2410 m</strong></div>
+  </div>
+</header>
+<main class="grid">
+        <article class="card" style="border-top:3px solid #f97316">
+          <div class="card-head">
+            <div><span class="rank">#1</span> <span class="st-name">Flumserberg</span> <span class="canton">SG</span></div>
+            <div class="score-wrap"><span class="score">33/100</span><span class="badge" style="background:#f9731622;color:#f97316;border:1px solid #f9731666">MARGINAL / CRUST</span></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Last snow: 1d ago (3.4 cm)</span><span class='tag'>Major 10cm+: 4d ago</span>
+            <span class="tag">Rain 7d: 2.3 mm</span>
+            <span class="tag">SLR 10.5:1 (Balanced)</span>
+            <span class="tag">0C Level: 2000 m</span>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="col-title">BASE (1400 m - Tannenboden)</div>
+              <div class="kv"><span>Temp</span><strong>2.1 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>22 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>8 / 26 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>1.0 / 2.4 cm</strong></div>
+            </div>
+            <div class="col">
+              <div class="col-title">SUMMIT (2222 m - Leist)</div>
+              <div class="kv"><span>Temp</span><strong>-2.1 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>75 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>10 / 26 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>3.1 / 11.1 cm</strong></div>
+            </div>
+          </div>
+          <div class="pills">
+            <span>P_base 59</span><span>F_age 0.50</span>
+            <span>Q_T 0.77</span><span>Q_W 1.00</span>
+            <span>RoS Pen -0</span>
+          </div>
+          <div class="fc-grid"><div class='fc-day'><div class='fc-lbl'>Today</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-2.4 / 5.1 C | 0.0 mm</div></div><div class='fc-day'><div class='fc-lbl'>+1d (12-16)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-0.1 / 4.9 C | 0.0 mm</div></div><div class='fc-day'><div class='fc-lbl'>+2d (12-17)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-2.5 / 0.0 C | 0.0 mm</div></div></div>
+        </article>
+        <article class="card" style="border-top:3px solid #f97316">
+          <div class="card-head">
+            <div><span class="rank">#2</span> <span class="st-name">Klosters / Davos</span> <span class="canton">GR</span></div>
+            <div class="score-wrap"><span class="score">31/100</span><span class="badge" style="background:#f9731622;color:#f97316;border:1px solid #f9731666">MARGINAL / CRUST</span></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Last snow: 1d ago (5.2 cm)</span><span class='tag'>Major 10cm+: 4d ago</span>
+            <span class="tag">Rain 7d: 0.6 mm</span>
+            <span class="tag">SLR 14.2:1 (Dry Powder)</span>
+            <span class="tag">0C Level: 2270 m</span>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="col-title">BASE (1191 m - Klosters Platz)</div>
+              <div class="kv"><span>Temp</span><strong>-0.3 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>37 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>7 / 15 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>0.1 / 1.4 cm</strong></div>
+            </div>
+            <div class="col">
+              <div class="col-title">SUMMIT (2844 m - Weissfluhgipfel)</div>
+              <div class="kv"><span>Temp</span><strong>-5.3 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>63 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>18 / 54 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>4.0 / 9.5 cm</strong></div>
+            </div>
+          </div>
+          <div class="pills">
+            <span>P_base 51</span><span>F_age 0.50</span>
+            <span>Q_T 0.96</span><span>Q_W 0.90</span>
+            <span>RoS Pen -1</span>
+          </div>
+          <div class="fc-grid"><div class='fc-day'><div class='fc-lbl'>Today</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-5.9 / 1.1 C | 1.2 mm</div></div><div class='fc-day'><div class='fc-lbl'>+1d (12-16)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-4.1 / 0.9 C | 0.0 mm</div></div><div class='fc-day'><div class='fc-lbl'>+2d (12-17)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-6.6 / -3.0 C | 0.0 mm</div></div></div>
+        </article>
+        <article class="card" style="border-top:3px solid #f97316">
+          <div class="card-head">
+            <div><span class="rank">#3</span> <span class="st-name">Braunwald</span> <span class="canton">GL</span></div>
+            <div class="score-wrap"><span class="score">23/100</span><span class="badge" style="background:#f9731622;color:#f97316;border:1px solid #f9731666">MARGINAL / CRUST</span></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Last snow: 2d ago (12.6 cm)</span><span class='tag'>Major 10cm+: 2d ago</span>
+            <span class="tag">Rain 7d: 1.6 mm</span>
+            <span class="tag">SLR 9.4:1 (Dense / Wet)</span>
+            <span class="tag">0C Level: 2100 m</span>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="col-title">BASE (1256 m - Village)</div>
+              <div class="kv"><span>Temp</span><strong>2.4 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>13 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>2 / 6 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>0.0 / 0.1 cm</strong></div>
+            </div>
+            <div class="col">
+              <div class="col-title">SUMMIT (1901 m - Gumen)</div>
+              <div class="kv"><span>Temp</span><strong>0.3 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>97 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>5 / 26 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>1.2 / 14.2 cm</strong></div>
+            </div>
+          </div>
+          <div class="pills">
+            <span>P_base 74</span><span>F_age 0.25</span>
+            <span>Q_T 0.60</span><span>Q_W 1.00</span>
+            <span>RoS Pen -3</span>
+          </div>
+          <div class="fc-grid"><div class='fc-day'><div class='fc-lbl'>Today</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-0.1 / 6.6 C | 0.2 mm</div></div><div class='fc-day'><div class='fc-lbl'>+1d (12-16)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>3.4 / 7.1 C | 0.0 mm</div></div><div class='fc-day'><div class='fc-lbl'>+2d (12-17)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>0.7 / 3.4 C | 0.1 mm</div></div></div>
+        </article>
+        <article class="card" style="border-top:3px solid #64748b">
+          <div class="card-head">
+            <div><span class="rank">#4</span> <span class="st-name">Engelberg-Titlis</span> <span class="canton">OW</span></div>
+            <div class="score-wrap"><span class="score">18/100</span><span class="badge" style="background:#64748b22;color:#64748b;border:1px solid #64748b66">POOR / CLOSED</span></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Last snow: 2d ago (8.3 cm)</span><span class='tag'>Major 10cm+: 4d ago</span>
+            <span class="tag">Rain 7d: 2.1 mm</span>
+            <span class="tag">SLR 13.9:1 (Balanced)</span>
+            <span class="tag">0C Level: 2410 m</span><span class='tag alert'>CRUST RISK</span>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="col-title">BASE (1050 m - Village)</div>
+              <div class="kv"><span>Temp</span><strong>4.0 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>15 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>3 / 9 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>0.0 / 0.0 cm</strong></div>
+            </div>
+            <div class="col">
+              <div class="col-title">SUMMIT (3028 m - Kleintitlis)</div>
+              <div class="kv"><span>Temp</span><strong>-5.2 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>70 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>10 / 49 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>0.5 / 8.9 cm</strong></div>
+            </div>
+          </div>
+          <div class="pills">
+            <span>P_base 53</span><span>F_age 0.67</span>
+            <span>Q_T 0.95</span><span>Q_W 0.96</span>
+            <span>RoS Pen -22</span>
+          </div>
+          <div class="fc-grid"><div class='fc-day'><div class='fc-lbl'>Today</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-5.8 / 1.2 C | 0.0 mm</div></div><div class='fc-day'><div class='fc-lbl'>+1d (12-16)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-4.7 / 0.4 C | 0.0 mm</div></div><div class='fc-day'><div class='fc-lbl'>+2d (12-17)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-7.2 / -4.7 C | 0.0 mm</div></div></div>
+        </article>
+        <article class="card" style="border-top:3px solid #64748b">
+          <div class="card-head">
+            <div><span class="rank">#5</span> <span class="st-name">Uetliberg</span> <span class="canton">ZH</span></div>
+            <div class="score-wrap"><span class="score">0/100</span><span class="badge" style="background:#64748b22;color:#64748b;border:1px solid #64748b66">POOR / CLOSED</span></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Last snow: 6d ago (3.5 cm)</span>
+            <span class="tag">Rain 7d: 26.4 mm</span>
+            <span class="tag">SLR 7.8:1 (Dense / Wet)</span>
+            <span class="tag">0C Level: 2330 m</span><span class='tag alert'>CRUST RISK</span><span class='tag alert'>WET / SLUSH</span>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="col-title">BASE (500 m - Triemli)</div>
+              <div class="kv"><span>Temp</span><strong>5.9 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>0 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>5 / 22 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>0.0 / 0.0 cm</strong></div>
+            </div>
+            <div class="col">
+              <div class="col-title">SUMMIT (870 m - Uto Kulm)</div>
+              <div class="kv"><span>Temp</span><strong>3.6 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>0 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>6 / 28 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>0.0 / 0.0 cm</strong></div>
+            </div>
+          </div>
+          <div class="pills">
+            <span>P_base 0</span><span>F_age 0.25</span>
+            <span>Q_T 0.22</span><span>Q_W 1.00</span>
+            <span>RoS Pen -22</span>
+          </div>
+          <div class="fc-grid"><div class='fc-day'><div class='fc-lbl'>Today</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>2.0 / 6.6 C | 0.0 mm</div></div><div class='fc-day'><div class='fc-lbl'>+1d (12-16)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-0.6 / 7.3 C | 0.0 mm</div></div><div class='fc-day'><div class='fc-lbl'>+2d (12-17)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-1.0 / 5.5 C | 0.0 mm</div></div></div>
+        </article>
+        <article class="card" style="border-top:3px solid #64748b">
+          <div class="card-head">
+            <div><span class="rank">#6</span> <span class="st-name">Hoch-Ybrig</span> <span class="canton">SZ</span></div>
+            <div class="score-wrap"><span class="score">0/100</span><span class="badge" style="background:#64748b22;color:#64748b;border:1px solid #64748b66">POOR / CLOSED</span></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Last snow: 2d ago (6.5 cm)</span><span class='tag'>Major 10cm+: 4d ago</span>
+            <span class="tag">Rain 7d: 7.0 mm</span>
+            <span class="tag">SLR 10.9:1 (Balanced)</span>
+            <span class="tag">0C Level: 2110 m</span><span class='tag alert'>CRUST RISK</span>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="col-title">BASE (1035 m - Weglosen)</div>
+              <div class="kv"><span>Temp</span><strong>2.4 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>8 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>6 / 9 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>0.0 / 0.0 cm</strong></div>
+            </div>
+            <div class="col">
+              <div class="col-title">SUMMIT (1771 m - Spirstock)</div>
+              <div class="kv"><span>Temp</span><strong>-0.1 C</strong></div>
+              <div class="kv"><span>Snow Depth</span><strong>66 cm</strong></div>
+              <div class="kv"><span>Wind / Gusts</span><strong>8 / 18 km/h</strong></div>
+              <div class="kv"><span>Fresh 24h / 48h</span><strong>1.9 / 8.5 cm</strong></div>
+            </div>
+          </div>
+          <div class="pills">
+            <span>P_base 50</span><span>F_age 0.25</span>
+            <span>Q_T 0.66</span><span>Q_W 1.00</span>
+            <span>RoS Pen -22</span>
+          </div>
+          <div class="fc-grid"><div class='fc-day'><div class='fc-lbl'>Today</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>-0.8 / 6.7 C | 0.0 mm</div></div><div class='fc-day'><div class='fc-lbl'>+1d (12-16)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>3.7 / 6.7 C | 0.0 mm</div></div><div class='fc-day'><div class='fc-lbl'>+2d (12-17)</div><div class='fc-val'>0.0 cm</div><div class='fc-sub'>1.2 / 3.7 C | 0.0 mm</div></div></div>
+        </article></main>
+</div></body></html>
