@@ -1,11 +1,11 @@
-# SOW v2: Zurich & Graubünden Expert Snow Radar (`snow_radar.py`)
+# SOW-01: Zurich & Graubünden Expert Snow Radar (`snow_radar.py`)
 
 ## 1. Objective & Scope
 Build a standalone Python 3 tool (`snow_radar.py`) using **only the Python standard library** (`urllib.request`, `urllib.parse`, `json`, `datetime`, `math`, `html`, `sys`) that queries Open-Meteo (`https://api.open-meteo.com/v1/forecast`) for **6 ski/mountain stations** across Zurich and Graubünden, measuring **both Base (Village) and Summit (Top Lift)** over a **17-day window (`past_days=14` + `forecast_days=3`)**.
 
 ### Strict Anti-Stub & Integrity Rules (Zero Exceptions)
 - **NO STUBS OR SIMPLIFICATIONS**: Never write `# Simplified for now`, placeholder constants (e.g., `F_age = 0.5`), or hardcoded example numbers (`1650 m`). Every score factor, `F_age`, `freezing_level_height`, `days_since_snow`, and forecast metric MUST be computed dynamically from the API JSON.
-- **LINE BUDGET**: Keep `snow_radar.py` concise (`<= 430` lines total) by writing one reusable `analyze_point(data)` helper for both Base & Summit and compact CSS.
+- **MODULARITY & FILE BUDGET**: Keep each Python file concise (`<= 400` lines) by using a reusable `analyze_point(data)` helper and compact CSS; split into local stdlib helper modules (e.g., `html_report.py`) if future SOWs expand the codebase, keeping `snow_radar.py` as the executable entrypoint.
 - **NULL-SAFE `safe_get`**: Always treat `None` inside JSON dicts/lists as `default`:
   ```python
   def safe_get(d, k, default=0.0):
@@ -14,7 +14,7 @@ Build a standalone Python 3 tool (`snow_radar.py`) using **only the Python stand
   ```
 
 Deliverables:
-1. `snow_radar.py` (executable, `<= 430` lines, prints sorted plain-text console table)
+1. `snow_radar.py` (executable entrypoint printing sorted plain-text console table)
 2. `snow_report.html` (self-contained, flat-design dark-mode Bento dashboard; **zero emojis, zero decorative icons, zero SVG**)
 
 ---

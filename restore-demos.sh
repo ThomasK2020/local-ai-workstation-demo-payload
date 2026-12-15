@@ -18,8 +18,7 @@ rsync -a \
   "${REPO_DIR}/SkiResort-Snow-Agent/" "${SNOW_DST}/"
 
 chmod +x "${SAMPLES_DST}/run_demo.py" \
-         "${SNOW_DST}/reset_snow_demo.sh" \
-         "${SNOW_DST}/reset_snow_demo_v2.sh"
+         "${SNOW_DST}/reset_snow_demo.sh"
 
 echo "[OK] Restored AI-Samples-Payloads -> ${SAMPLES_DST}"
 echo "[OK] Restored SkiResort-Snow-Agent -> ${SNOW_DST}"

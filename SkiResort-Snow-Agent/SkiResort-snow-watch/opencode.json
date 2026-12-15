@@ -3,6 +3,6 @@
   "model": "lemonade/Qwen3-Coder-30B-A3B-Instruct-GGUF",
   "instructions": [
     "AGENTS.md",
-    "SOW_SNOW_RADAR.md"
+    "SOW/*.md"
   ]
 }
